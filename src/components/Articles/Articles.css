@@ -1,0 +1,28 @@
+.articles__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.article {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+}
+
+.article h3 {
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.article p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+@media (max-width: 900px) {
+  .articles__list {
+    grid-template-columns: 1fr;
+  }
+}

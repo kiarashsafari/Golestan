@@ -1,0 +1,15 @@
+.about {
+  background: #fff;
+}
+
+.about__inner {
+  max-width: 900px;
+}
+
+.about__text {
+  font-size: 16px;
+  line-height: 2.3;
+  color: #444;
+  margin-bottom: 18px;
+  text-align: justify;
+}

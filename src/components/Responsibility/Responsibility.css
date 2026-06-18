@@ -1,0 +1,12 @@
+.responsibility__box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 900px;
+}
+
+.responsibility__box p {
+  line-height: 2.1;
+  color: #444;
+}
